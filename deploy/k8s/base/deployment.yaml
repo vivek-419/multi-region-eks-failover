@@ -1,0 +1,49 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: failover-api
+  namespace: default
+  labels:
+    app: failover-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: failover-api
+  template:
+    metadata:
+      labels:
+        app: failover-api
+    spec:
+      serviceAccountName: failover-api
+      containers:
+        - name: api
+          image: failover-api:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8000
+              protocol: TCP
+          env:
+            - name: TABLE_NAME
+              value: eks-failover-items
+            - name: REGION
+              value: us-east-1
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 250m
+              memory: 256Mi
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 8000
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: 8000
+            initialDelaySeconds: 10
+            periodSeconds: 15

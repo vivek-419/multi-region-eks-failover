@@ -1,0 +1,4 @@
+gh_deploy_role_arn        = "arn:aws:iam::431182550599:role/eks-failover-gh-deploy"
+app_pod_identity_role_arn = "arn:aws:iam::431182550599:role/eks-failover-app-pod-role"
+k8s_version               = "1.35"
+enable_secondary          = false

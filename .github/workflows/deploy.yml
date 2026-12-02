@@ -1,0 +1,79 @@
+name: Deploy to Multi-Region EKS
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "app/**"
+      - "deploy/**"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+env:
+  IMAGE_NAME: eks-failover-api
+  ACCOUNT_ID: "431182550599"
+
+jobs:
+  build-and-deploy:
+    name: Build Once & Deploy to Active Regions
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure AWS Credentials (gh-deploy OIDC)
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.GH_DEPLOY_ROLE_ARN || 'arn:aws:iam::431182550599:role/eks-failover-gh-deploy' }}
+          aws-region: us-east-1
+
+      - name: Login to Amazon ECR (us-east-1 & us-east-2)
+        run: |
+          aws ecr get-login-password --region us-east-1 | \
+            docker login --username AWS --password-stdin "${ACCOUNT_ID}.dkr.ecr.us-east-1.amazonaws.com"
+          aws ecr get-login-password --region us-east-2 | \
+            docker login --username AWS --password-stdin "${ACCOUNT_ID}.dkr.ecr.us-east-2.amazonaws.com"
+
+      - name: Build Once & Push to Both Regional ECRs
+        run: |
+          TAG="${GITHUB_SHA::7}"
+          ECR_1="${ACCOUNT_ID}.dkr.ecr.us-east-1.amazonaws.com/${IMAGE_NAME}"
+          ECR_2="${ACCOUNT_ID}.dkr.ecr.us-east-2.amazonaws.com/${IMAGE_NAME}"
+
+          docker build --platform linux/amd64 -t "${ECR_1}:${TAG}" -t "${ECR_1}:latest" ./app
+          docker tag "${ECR_1}:${TAG}" "${ECR_2}:${TAG}"
+          docker tag "${ECR_1}:${TAG}" "${ECR_2}:latest"
+
+          docker push "${ECR_1}:${TAG}"
+          docker push "${ECR_1}:latest"
+          docker push "${ECR_2}:${TAG}"
+          docker push "${ECR_2}:latest"
+
+      - name: Deploy to Primary (us-east-1)
+        run: |
+          TAG="${GITHUB_SHA::7}"
+          if aws eks describe-cluster --region us-east-1 --name eks-failover-us-east-1 >/dev/null 2>&1; then
+            aws eks update-kubeconfig --region us-east-1 --name eks-failover-us-east-1
+            sed -i "s/newTag: .*/newTag: ${TAG}/" deploy/k8s/overlays/us-east-1/kustomization.yaml
+            kubectl apply -k deploy/k8s/overlays/us-east-1
+            kubectl rollout status deployment/failover-api --timeout=180s
+          else
+            echo "Primary cluster eks-failover-us-east-1 is not running; skipping."
+          fi
+
+      - name: Deploy to Secondary (us-east-2)
+        run: |
+          TAG="${GITHUB_SHA::7}"
+          if aws eks describe-cluster --region us-east-2 --name eks-failover-us-east-2 >/dev/null 2>&1; then
+            aws eks update-kubeconfig --region us-east-2 --name eks-failover-us-east-2
+            sed -i "s/newTag: .*/newTag: ${TAG}/" deploy/k8s/overlays/us-east-2/kustomization.yaml
+            kubectl apply -k deploy/k8s/overlays/us-east-2
+            kubectl rollout status deployment/failover-api --timeout=180s
+          else
+            echo "Secondary cluster eks-failover-us-east-2 is not running; skipping."
+          fi

@@ -1,0 +1,86 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  app-test-and-build:
+    name: App Tests & Docker Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: app/requirements.txt
+
+      - name: Install dependencies & run pytest
+        working-directory: app
+        run: |
+          pip install -r requirements.txt
+          pytest -v
+
+      - name: Build Docker image (linux/amd64)
+        run: docker build --platform linux/amd64 -t failover-api:ci ./app
+
+  terraform-checks:
+    name: Terraform Fmt, Validate, TFLint & Checkov
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure AWS Credentials (gh-plan OIDC)
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.GH_PLAN_ROLE_ARN || 'arn:aws:iam::431182550599:role/eks-failover-gh-plan' }}
+          aws-region: us-east-1
+
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.10.5"
+
+      - name: Terraform Format Check
+        run: terraform fmt -check -recursive
+
+      - name: Terraform Validate
+        run: |
+          for dir in bootstrap persistent clusters dns; do
+            if [ -d "$dir" ]; then
+              echo "=== Validating $dir ==="
+              terraform -chdir="$dir" init -backend=false
+              terraform -chdir="$dir" validate
+            fi
+          done
+
+      - name: Setup TFLint
+        uses: terraform-linters/setup-tflint@v4
+
+      - name: Run TFLint
+        run: |
+          tflint --init
+          for dir in modules/region-cluster bootstrap persistent clusters dns; do
+            if [ -d "$dir" ]; then
+              echo "=== Linting $dir ==="
+              tflint --chdir="$dir"
+            fi
+          done
+
+      - name: Run Checkov Security Scan
+        uses: bridgecrewio/checkov-action@v12
+        with:
+          directory: .
+          framework: terraform
+          soft_fail: true
