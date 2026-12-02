@@ -72,7 +72,7 @@ data "aws_iam_policy_document" "gh_plan_trust" {
     condition {
       test     = "StringLike"
       variable = "token.actions.githubusercontent.com:sub"
-      values   = ["repo:${var.github_repo}:*"]
+      values   = ["repo:${split("/", var.github_repo)[0]}*/${split("/", var.github_repo)[1]}*:*"]
     }
   }
 }
@@ -107,9 +107,12 @@ data "aws_iam_policy_document" "gh_deploy_trust" {
     }
 
     condition {
-      test     = "StringEquals"
+      test     = "StringLike"
       variable = "token.actions.githubusercontent.com:sub"
-      values   = ["repo:${var.github_repo}:ref:refs/heads/main"]
+      values = [
+        "repo:${split("/", var.github_repo)[0]}*/${split("/", var.github_repo)[1]}*:ref:refs/heads/main",
+        "repo:${split("/", var.github_repo)[0]}*/${split("/", var.github_repo)[1]}*:environment:production",
+      ]
     }
   }
 }

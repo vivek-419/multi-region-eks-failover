@@ -7,7 +7,7 @@ from botocore.exceptions import BotoCoreError, ClientError
 from fastapi import FastAPI, HTTPException, Response, status
 from pydantic import BaseModel, Field
 
-app = FastAPI(title="Multi-Region Failover API", version="1.0.0")
+app = FastAPI(title="Multi-Region Failover API", version="1.0.1")
 
 
 class ItemIn(BaseModel):
@@ -104,3 +104,7 @@ def get_item(item_id: str) -> dict[str, str]:
             detail=f"Item '{item_id}' not found",
         )
     return item
+
+
+
+print("Changes")
