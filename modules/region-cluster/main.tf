@@ -47,6 +47,11 @@ module "eks" {
   enable_cluster_creator_admin_permissions = true
   cluster_enabled_log_types                = []
 
+  tags = {
+    Project = "eks-failover"
+    Region  = var.region_name
+  }
+
   cluster_addons = {
     coredns = {
       most_recent = true
