@@ -1,0 +1,173 @@
+--- Drill started at Thu Dec  3 02:39:18 IST 2026 ---
+02:39:19 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:39:20 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:39:22 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:39:23 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:39:25 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:39:27 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:39:29 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:39:30 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:39:32 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:39:33 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:39:35 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+--- Drill started at Thu Dec  3 02:40:18 IST 2026 ---
+02:40:19 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+02:40:21 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+02:40:22 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+02:40:24 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+02:40:25 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+02:40:27 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+02:40:29 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+02:40:30 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> <html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+--- Drill started at Thu Dec  3 02:40:49 IST 2026 ---
+02:40:49 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:40:51 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:40:53 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:40:54 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:40:56 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:40:58 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:40:59 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:01 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:02 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:04 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:05 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:07 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:09 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:10 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:12 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:14 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:15 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:17 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:19 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:20 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:22 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:24 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:25 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:27 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:28 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:41:30 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+--- Drill started at Thu Dec  3 02:42:20 IST 2026 ---
+02:42:21 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:23 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:24 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:26 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:28 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:29 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:31 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:32 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:34 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:36 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:37 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:39 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:41 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:42 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:44 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:45 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:47 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:49 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:50 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:52 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:53 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:55 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:57 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:42:58 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:00 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:02 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:03 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:05 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:07 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:08 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:10 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:12 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:13 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:15 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:16 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:18 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:20 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:22 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:23 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:25 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:26 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:28 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:30 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:31 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:33 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:35 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:36 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:38 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:40 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:41 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:43 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:44 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:46 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:48 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:49 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:51 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:53 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:54 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:56 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:57 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:43:59 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:44:01 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:44:02 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:44:04 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:44:05 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:44:07 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:44:09 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:44:10 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:44:12 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:44:14 [k8s-default-failover-cc52255e80-1909142822.us-east-2.elb.amazonaws.com] -> {"region":"us-east-2"}
+02:44:16 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:44:17 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:44:19 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:44:20 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:44:22 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:44:24 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:44:25 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:44:27 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:44:28 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:44:30 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:44:31 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:44:33 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:44:35 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
+02:44:36 [k8s-default-failover-220c7296d2-989767173.us-east-1.elb.amazonaws.com] -> {"region":"us-east-1"}
